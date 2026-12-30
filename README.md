@@ -39,6 +39,8 @@ A supervised machine learning project that predicts student placement outcomes (
 ## Installation & Setup
 1. Clone or download the repository and open a terminal in the project root
    ```bash
+   git clone [https://github.com/aryagupta1305-commits/](https://github.com/aryagupta1305-commits/)<your-repo-name>.git 
+   cd <your-repo-name>
 2. Install the required dependencies
    ````bash
    pip install -r requirements.txt
